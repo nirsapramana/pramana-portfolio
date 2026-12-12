@@ -44,9 +44,9 @@ section{padding:96px 0}
 .skill h3{margin:10px 0 6px;font-size:1.05rem}
 .skill p{font-size:.92rem}
 /* project */
-#project{background:var(--bg2)}
-.proj-card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 20px 50px -30px rgba(15,23,42,.25);margin-top:36px}
-.proj-card img{width:100%;display:block}
+#project{background:#e7ecf3}
+.proj-card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 20px 50px -30px rgba(15,23,42,.25);margin:36px auto 0;max-width:680px}
+.proj-card img{width:100%;display:block;aspect-ratio:2/1;object-fit:cover;object-position:center}
 .proj-body{padding:30px 32px 34px}
 .tags{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
 .tag{background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4;font-size:.8rem;font-weight:600;padding:4px 12px;border-radius:999px}
@@ -57,14 +57,28 @@ section{padding:96px 0}
 /* contact */
 #kontak{text-align:center}
 #kontak .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
-footer{background:var(--ink);color:#94a3b8;padding:28px 0;font-size:.9rem;text-align:center}
-footer a{color:#e2e8f0;text-decoration:none}
+footer{background:var(--ink);color:#94a3b8;padding:56px 0 24px;font-size:.9rem}
+.fgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+.fgrid h4{color:#fff;font-size:1.05rem;margin-bottom:14px}
+.fgrid a{color:#cbd5e1;text-decoration:none;display:block;margin-bottom:8px}
+.fgrid a:hover{color:#5eead4}
+.fname{color:#fff;font-weight:800;font-size:1.4rem;margin-bottom:12px}
+.fmail{color:#cbd5e1;display:block;margin-bottom:6px;text-decoration:none}
+.fmail:hover{color:#5eead4}
+.fdiv{border-top:1px solid rgba(148,163,184,.25);margin:36px 0 20px}
+.soc{display:flex;gap:14px;justify-content:center}
+.soc a{width:42px;height:42px;border:1px solid rgba(148,163,184,.4);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#e2e8f0;text-decoration:none;font-size:1.05rem}
+.soc a:hover{border-color:var(--accent);color:#5eead4}
+.fcredit{text-align:center;color:#64748b;margin-top:18px;font-size:.85rem}
+.totop{position:fixed;bottom:24px;right:24px;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:1.2rem;box-shadow:0 8px 20px -6px rgba(13,148,136,.5);z-index:60}
+.totop:hover{background:#0f766e}
+@media(max-width:820px){.fgrid{grid-template-columns:1fr;gap:28px;text-align:center}.soc{justify-content:center}}
 @media(max-width:820px){.hero{grid-template-columns:1fr;text-align:center}.hero .desc{margin:18px auto 26px}.hero .cta{justify-content:center}.navlinks{gap:16px;font-size:.9rem}section{padding:70px 0}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
-<a href="#home" class="logo">pramana<span>.data</span></a>
+<a href="#home" class="logo">nirsa<span>pramana</span></a>
 <div class="navlinks">
 <a href="#home">Beranda</a><a href="#tentang">Tentang</a><a href="#project">Project</a><a href="#kontak">Kontak</a>
 </div>
@@ -125,5 +139,31 @@ footer a{color:#e2e8f0;text-decoration:none}
 </div>
 </div></section>
 
-<footer><div class="wrap">© 2026 <a href="https://github.com/nirsapramana">pramana.data</a> · Dibuat dengan detail dan data yang rapi</footer>
+<footer><div class="wrap">
+<div class="fgrid">
+<div>
+<div class="fname">Muhammad Nirsa Pramana</div>
+<h4>Hubungi Saya</h4>
+<a class="fmail" href="mailto:nirsapramana85@gmail.com">nirsapramana85@gmail.com</a>
+<a class="fmail" href="https://wa.me/6287763285369">WhatsApp 0877-6328-5369</a>
+</div>
+<div>
+<h4>Tautan</h4>
+<a href="#home">Beranda</a><a href="#tentang">Tentang Saya</a><a href="#project">Project</a><a href="#kontak">Kontak</a>
+</div>
+<div>
+<h4>Portfolio</h4>
+<a href="project.html">Project Excel Administration 2025</a>
+<a href="https://github.com/nirsapramana" target="_blank">GitHub</a>
+</div>
+</div>
+<div class="fdiv"></div>
+<div class="soc">
+<a href="mailto:nirsapramana85@gmail.com" title="Email">✉️</a>
+<a href="https://wa.me/6287763285369" title="WhatsApp">💬</a>
+<a href="https://github.com/nirsapramana" target="_blank" title="GitHub">🐙</a>
+</div>
+<div class="fcredit">© 2026 Muhammad Nirsa Pramana · Dibuat dengan detail dan data yang rapi</div>
+</div></footer>
+<a class="totop" href="#home" title="Ke atas">↑</a>
 </body></html>
